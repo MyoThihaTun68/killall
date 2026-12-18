@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Knight Isometric Open World",
+  "description": "An isometric open world action adventure game built with Three.js featuring the Shadow Knight character, exploration, quests, enemies, combat, and dynamic voxel/isometric style world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
